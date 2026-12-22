@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hola, soy Jared Tlahuetl Epitacio </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <!--  -->
-<img align="right" alt="GIF" src="https://github.com/abraham-kwizera/abraham-kwizera/blob/main/animation/animation-hero.gif?raw=true" height="300"/>
+height="300"/>
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=I+am+ready+for+any+challenge..&hearts;++;Self-taught+Front-End+Developer,;Computer+Science,;Active+Learner/Researcher,;"></a>
 </p>
@@ -12,6 +12,7 @@ Ingeniero en Gestión y Desarrollo de Software, ubicado en Puebla, México.
 **Busco oportunidades como desarrollador**, con disponibilidad para reubicarme y viajar.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jaredsoftdev)
+<img align="right" alt="GIF" src="https://github.com/abraham-kwizera/abraham-kwizera/blob/main/animation/animation-hero.gif?raw=true" 
 
 ## 💼 Experiencia destacada
 
