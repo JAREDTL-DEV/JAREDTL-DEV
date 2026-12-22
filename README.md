@@ -10,7 +10,7 @@
 Ingeniero en Gestión y Desarrollo de Software, ubicado en Puebla, México.
 **Busco oportunidades como desarrollador**, con disponibilidad para reubicarme y viajar.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jared-tlahuetl-software-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge)](www.linkedin.com/in/jaredsoftdev)
 
 ## 💼 Experiencia destacada
 
